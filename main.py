@@ -62,7 +62,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # ── Load data ──────────────────────────────────────────────────────────────────
-SHEET_ID = "1xI7tw2lEnBO2UyPygqfpYAxNOtPdVvLbtK08Y5BLayY"
+SHEET_ID = st.secrets["SHEET_ID"]
 CSV_URL = f"https://docs.google.com/spreadsheets/d/{SHEET_ID}/export?format=csv"
 
 @st.cache_data(show_spinner="Loading tweets from your spreadsheet…")
